@@ -99,7 +99,7 @@
 
     <!-- Education -->
     <text x="60" y="220" font-size="18" fill="#8b949e">
-      🎓 BSc (Hons) Health Information and Communication Technology
+      🎓 BHSc (Hons) in Health Information and Communication Technology
       <animate attributeName="opacity" values="0;1" dur="2s" begin="1s" fill="freeze" />
     </text>
 
