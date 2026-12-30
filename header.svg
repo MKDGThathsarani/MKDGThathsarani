@@ -5,7 +5,7 @@
       <stop offset="0%" style="stop-color:#0a0f1d;stop-opacity:1" />
       <stop offset="100%" style="stop-color:#0d1b2a;stop-opacity:1" />
     </linearGradient>
-    
+
     <!-- Text Gradient -->
     <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" style="stop-color:#00f2fe;stop-opacity:1" />
@@ -25,7 +25,7 @@
   <!-- Background -->
   <rect width="1200" height="400" fill="url(#bgGrad)" rx="15"/>
 
-  <!-- Animated Network Lines & Dots -->
+  <!-- Animated Network Lines -->
   <g stroke="#00f2fe" stroke-width="0.5" opacity="0.3">
     <line x1="100" y1="50" x2="300" y2="150">
       <animate attributeName="opacity" values="0.1;0.6;0.1" dur="4s" repeatCount="indefinite" />
@@ -81,9 +81,9 @@
     </circle>
   </g>
 
-  <!-- Profile Text (Fade In Animation) -->
+  <!-- Profile Text -->
   <g text-anchor="start" font-family="'Segoe UI', Arial, sans-serif">
-    
+
     <!-- Name -->
     <text x="60" y="130" font-size="55" font-weight="bold" fill="url(#textGrad)" filter="url(#glow)">
       M.K.D.G. Thathsarani
@@ -91,26 +91,34 @@
       <animateTransform attributeName="transform" type="translate" values="-20,0; 0,0" dur="2s" fill="freeze" />
     </text>
 
-    <!-- Title -->
-    <text x="60" y="180" font-size="24" fill="#ffffff" opacity="0.9">
-      Software Engineering Undergraduate | Fullstack Developer
+    <!-- Role / Headline -->
+    <text x="60" y="180" font-size="26" font-weight="600" fill="#ffffff" opacity="0.95">
+      Software Engineer Intern · Backend &amp; AI
       <animate attributeName="opacity" values="0;1" dur="2s" begin="0.5s" fill="freeze" />
     </text>
 
-    <!-- Education -->
-    <text x="60" y="220" font-size="18" fill="#8b949e">
-      🎓 BHSc (Hons) in Health Information and Communication Technology
-      <animate attributeName="opacity" values="0;1" dur="2s" begin="1s" fill="freeze" />
+    <!-- Subtitle -->
+    <text x="60" y="215" font-size="18" fill="#8b949e">
+      Final-Year Undergraduate · Full-Stack Developer
+      <animate attributeName="opacity" values="0;1" dur="2s" begin="0.8s" fill="freeze" />
     </text>
 
-    <!-- Contact Info -->
-    <text x="60" y="270" font-size="16" fill="#58a6ff">
-      📧 mkdgthathsarani@gmail.com
-      <animate attributeName="opacity" values="0;1" dur="2s" begin="1.5s" fill="freeze" />
+    <!-- Education -->
+    <text x="60" y="260" font-size="17" fill="#8b949e">
+      🎓 BHSc (Hons) in Health Information &amp; Communication Technology
+      <animate attributeName="opacity" values="0;1" dur="2s" begin="1.1s" fill="freeze" />
     </text>
+
+    <!-- Focus Stack -->
     <text x="60" y="300" font-size="16" fill="#58a6ff">
-      🔗 linkedin.com/in/m-k-d-githmi-thathsarani-91754a297
-      <animate attributeName="opacity" values="0;1" dur="2s" begin="2s" fill="freeze" />
+      ⚙️ Node.js · Express · PostgreSQL · Python · TensorFlow Lite
+      <animate attributeName="opacity" values="0;1" dur="2s" begin="1.4s" fill="freeze" />
+    </text>
+
+    <!-- Location -->
+    <text x="60" y="335" font-size="15" fill="#58a6ff">
+      📍 Bombuwala, Kaluthara, Sri Lanka
+      <animate attributeName="opacity" values="0;1" dur="2s" begin="1.7s" fill="freeze" />
     </text>
 
   </g>
